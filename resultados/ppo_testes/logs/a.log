@@ -1,0 +1,6 @@
+retomando de resultados/ppo/9x9/checkpoints_semente0/ep0150023.pt (150023 partidas)
+ep  150023  teste  68.1%  treino   0.0%       3s  
+ep  155207  teste  68.5%  treino  63.7%     276s  entropia 0.998  kl 0.020  cortado 0.143  erro_valor 0.206
+ep  160426  teste  70.6%  treino  65.9%    1056s  entropia 1.096  kl 0.009  cortado 0.105  erro_valor 0.203
+ep  165711  teste  71.3%  treino  65.3%    2572s  entropia 1.189  kl 0.005  cortado 0.059  erro_valor 0.222
+final: 70.2% de vitórias em 3202s

@@ -1,0 +1,30 @@
+ep       0  teste   3.5%  treino   0.0%       1s  
+ep    5376  teste  27.1%  treino   7.5%      66s  entropia 2.518  kl 0.019  cortado 0.205  erro_valor 0.294
+ep   10602  teste  43.9%  treino  29.3%     106s  entropia 2.056  kl 0.020  cortado 0.211  erro_valor 0.484
+ep   16036  teste  51.4%  treino  43.4%     149s  entropia 1.749  kl 0.025  cortado 0.220  erro_valor 0.455
+ep   21145  teste  58.4%  treino  51.6%     191s  entropia 1.530  kl 0.021  cortado 0.207  erro_valor 0.409
+ep   26710  teste  63.3%  treino  56.4%     239s  entropia 1.263  kl 0.033  cortado 0.234  erro_valor 0.396
+ep   31714  teste  62.9%  treino  57.5%     279s  entropia 1.155  kl 0.038  cortado 0.240  erro_valor 0.395
+ep   37165  teste  65.5%  treino  59.2%     326s  entropia 1.138  kl 0.038  cortado 0.249  erro_valor 0.415
+ep   42529  teste  66.9%  treino  63.1%     374s  entropia 1.014  kl 0.040  cortado 0.237  erro_valor 0.338
+ep   47984  teste  67.6%  treino  64.2%     418s  entropia 0.927  kl 0.040  cortado 0.211  erro_valor 0.322
+ep   53405  teste  66.2%  treino  63.4%     465s  entropia 0.936  kl 0.035  cortado 0.232  erro_valor 0.360
+ep   58885  teste  67.0%  treino  65.7%     511s  entropia 0.868  kl 0.035  cortado 0.208  erro_valor 0.339
+ep   64354  teste  69.5%  treino  67.2%     561s  entropia 0.762  kl 0.039  cortado 0.198  erro_valor 0.313
+ep   69769  teste  69.4%  treino  67.5%     613s  entropia 0.783  kl 0.038  cortado 0.190  erro_valor 0.309
+ep   75131  teste  69.4%  treino  68.2%     675s  entropia 0.693  kl 0.044  cortado 0.187  erro_valor 0.315
+ep   80410  teste  70.0%  treino  67.1%     728s  entropia 0.701  kl 0.035  cortado 0.170  erro_valor 0.316
+ep   85682  teste  68.1%  treino  68.2%     784s  entropia 0.667  kl 0.031  cortado 0.163  erro_valor 0.338
+ep   91001  teste  70.5%  treino  67.9%     879s  entropia 0.638  kl 0.029  cortado 0.161  erro_valor 0.301
+ep   96307  teste  69.3%  treino  67.8%     930s  entropia 0.612  kl 0.027  cortado 0.154  erro_valor 0.313
+ep  101636  teste  70.6%  treino  68.9%     985s  entropia 0.556  kl 0.028  cortado 0.152  erro_valor 0.283
+ep  106974  teste  73.3%  treino  72.0%    1035s  entropia 0.592  kl 0.018  cortado 0.128  erro_valor 0.268
+ep  112217  teste  72.2%  treino  70.1%    1091s  entropia 0.637  kl 0.018  cortado 0.120  erro_valor 0.272
+ep  117533  teste  72.1%  treino  71.0%    1137s  entropia 0.649  kl 0.013  cortado 0.116  erro_valor 0.277
+ep  122843  teste  72.7%  treino  69.3%    1187s  entropia 0.584  kl 0.013  cortado 0.117  erro_valor 0.300
+ep  128098  teste  72.9%  treino  71.6%    1241s  entropia 0.606  kl 0.010  cortado 0.107  erro_valor 0.283
+ep  133427  teste  72.7%  treino  72.0%    1289s  entropia 0.699  kl 0.009  cortado 0.087  erro_valor 0.299
+ep  138662  teste  72.4%  treino  71.5%    1396s  entropia 0.676  kl 0.007  cortado 0.068  erro_valor 0.285
+ep  143902  teste  72.9%  treino  70.4%    1530s  entropia 0.666  kl 0.004  cortado 0.053  erro_valor 0.275
+ep  149173  teste  73.3%  treino  73.1%    1580s  entropia 0.593  kl 0.001  cortado 0.009  erro_valor 0.292
+final: 73.2% de vitórias em 1593s

@@ -1,0 +1,22 @@
+retomando de resultados/ppo_ajuste/9x9/checkpoints_semente0/ep0170157.pt (170157 partidas)
+ep  170157  teste  70.2%  treino   0.0%    3382s  
+ep  175325  teste  68.1%  treino  72.5%    3779s  entropia 0.782  kl 0.020  cortado 0.146  erro_valor 0.156
+ep  180485  teste  69.4%  treino  71.8%    4147s  entropia 0.757  kl 0.022  cortado 0.144  erro_valor 0.153
+ep  185743  teste  67.0%  treino  72.0%    4516s  entropia 0.713  kl 0.016  cortado 0.123  erro_valor 0.179
+ep  190773  teste  70.8%  treino  70.0%    4853s  entropia 0.683  kl 0.022  cortado 0.132  erro_valor 0.173
+ep  195973  teste  68.0%  treino  72.5%    5235s  entropia 0.714  kl 0.017  cortado 0.129  erro_valor 0.161
+ep  201223  teste  67.9%  treino  72.0%    5619s  entropia 0.673  kl 0.016  cortado 0.108  erro_valor 0.160
+ep  206377  teste  67.5%  treino  72.4%    6000s  entropia 0.671  kl 0.018  cortado 0.126  erro_valor 0.162
+ep  211608  teste  66.3%  treino  72.4%    6363s  entropia 0.714  kl 0.015  cortado 0.113  erro_valor 0.144
+ep  216782  teste  66.8%  treino  71.6%    6723s  entropia 0.723  kl 0.015  cortado 0.127  erro_valor 0.146
+ep  221866  teste  70.0%  treino  72.9%    7086s  entropia 0.680  kl 0.013  cortado 0.105  erro_valor 0.142
+ep  226972  teste  72.4%  treino  73.0%    7452s  entropia 0.684  kl 0.010  cortado 0.103  erro_valor 0.124
+ep  232069  teste  71.7%  treino  74.0%    7821s  entropia 0.678  kl 0.011  cortado 0.090  erro_valor 0.155
+ep  237214  teste  71.7%  treino  73.2%    8191s  entropia 0.735  kl 0.009  cortado 0.083  erro_valor 0.178
+ep  242395  teste  75.1%  treino  73.9%    8564s  entropia 0.742  kl 0.008  cortado 0.084  erro_valor 0.169
+ep  247493  teste  72.8%  treino  73.4%    8937s  entropia 0.768  kl 0.006  cortado 0.073  erro_valor 0.145
+ep  252616  teste  73.6%  treino  74.6%    9324s  entropia 0.805  kl 0.004  cortado 0.047  erro_valor 0.151
+ep  257701  teste  73.5%  treino  73.7%    9641s  entropia 0.859  kl 0.003  cortado 0.037  erro_valor 0.175
+ep  262785  teste  73.2%  treino  73.8%    9807s  entropia 0.899  kl 0.002  cortado 0.020  erro_valor 0.156
+ep  267836  teste  74.0%  treino  75.0%    9962s  entropia 0.826  kl 0.001  cortado 0.009  erro_valor 0.126
+final: 74.2% de vitórias em 10035s

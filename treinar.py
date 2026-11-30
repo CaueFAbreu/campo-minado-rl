@@ -26,7 +26,7 @@ SEMENTES_TESTE = range(10_000_000, 10_001_000)  # nunca usadas no treino
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--tabuleiro", choices=TABULEIROS, default="5x5")
+    p.add_argument("--tabuleiro", choices=TABULEIROS, default="9x9")
     p.add_argument("--semente", type=int, default=0)
     p.add_argument("--episodios", type=int, default=100_000)
     p.add_argument("--paralelos", type=int, default=32, help="partidas jogadas ao mesmo tempo")

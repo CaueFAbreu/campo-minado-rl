@@ -1,0 +1,4 @@
+retomando de resultados/ppo_ajuste/9x9/checkpoints_semente0/ep0270051.pt (270051 partidas)
+ep  270051  teste  74.2%  treino   0.0%       3s  
+ep  275072  teste  72.9%  treino  68.9%     432s  entropia 1.130  kl 0.009  cortado 0.100  erro_valor 0.044
+final: 75.8% de vitórias em 946s

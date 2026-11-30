@@ -1,0 +1,23 @@
+ep       0  teste   0.0%  treino   0.0%       1s  
+ep    5403  teste   3.7%  treino   0.6%     103s  entropia 3.368  kl 0.016  cortado 0.188  erro_valor 0.188
+ep   10582  teste  12.9%  treino   8.2%     197s  entropia 2.635  kl 0.024  cortado 0.245  erro_valor 0.315
+ep   15818  teste  26.8%  treino  19.8%     303s  entropia 2.340  kl 0.028  cortado 0.255  erro_valor 0.353
+ep   21116  teste  37.0%  treino  31.6%     425s  entropia 2.048  kl 0.042  cortado 0.313  erro_valor 0.285
+ep   26155  teste  47.0%  treino  38.6%     554s  entropia 1.892  kl 0.040  cortado 0.296  erro_valor 0.299
+ep   31435  teste  45.9%  treino  38.9%     709s  entropia 1.643  kl 0.059  cortado 0.330  erro_valor 0.282
+ep   36749  teste  46.3%  treino  42.4%     899s  entropia 1.553  kl 0.063  cortado 0.330  erro_valor 0.298
+ep   42030  teste  52.6%  treino  46.0%    1068s  entropia 1.390  kl 0.058  cortado 0.312  erro_valor 0.255
+ep   47270  teste  50.3%  treino  45.0%    1217s  entropia 1.345  kl 0.065  cortado 0.303  erro_valor 0.263
+ep   52509  teste  47.6%  treino  47.0%    1465s  entropia 1.221  kl 0.076  cortado 0.323  erro_valor 0.264
+ep   57741  teste  48.8%  treino  46.0%    1653s  entropia 1.152  kl 0.079  cortado 0.323  erro_valor 0.270
+ep   62921  teste  50.2%  treino  52.2%    1809s  entropia 1.110  kl 0.078  cortado 0.308  erro_valor 0.265
+ep   68137  teste  51.5%  treino  50.8%    1936s  entropia 0.990  kl 0.071  cortado 0.297  erro_valor 0.266
+ep   73248  teste  56.1%  treino  51.2%    2034s  entropia 1.022  kl 0.072  cortado 0.283  erro_valor 0.270
+ep   78349  teste  54.9%  treino  53.7%    2146s  entropia 1.016  kl 0.067  cortado 0.268  erro_valor 0.239
+ep   83412  teste  55.0%  treino  53.5%    2296s  entropia 1.057  kl 0.068  cortado 0.264  erro_valor 0.275
+ep   88521  teste  56.5%  treino  54.5%    2408s  entropia 1.013  kl 0.056  cortado 0.249  erro_valor 0.270
+ep   93535  teste  59.6%  treino  55.5%    2510s  entropia 0.928  kl 0.061  cortado 0.223  erro_valor 0.250
+ep   98563  teste  59.5%  treino  56.1%    2611s  entropia 0.871  kl 0.045  cortado 0.211  erro_valor 0.241
+ep  103853  teste  58.5%  treino  56.3%    2723s  entropia 0.826  kl 0.051  cortado 0.209  erro_valor 0.232
+ep  109081  teste  60.4%  treino  59.3%    2877s  entropia 0.849  kl 0.040  cortado 0.195  erro_valor 0.213
+ep  114283  teste  63.1%  treino  58.8%    3173s  entropia 0.814  kl 0.037  cortado 0.167  erro_valor 0.219

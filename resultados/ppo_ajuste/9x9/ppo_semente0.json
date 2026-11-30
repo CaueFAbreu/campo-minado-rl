@@ -1,0 +1,131 @@
+{
+ "algoritmo": "PPO",
+ "config": {
+  "tabuleiro": "9x9",
+  "semente": 0,
+  "episodios": 270000,
+  "paralelos": 64,
+  "passos": 64,
+  "gamma": 0.9,
+  "lambda_gae": 0.95,
+  "corte": 0.2,
+  "epocas": 8,
+  "lote": 512,
+  "lr": 0.0002,
+  "lr_final": 1e-05,
+  "entropia": 0.003,
+  "peso_valor": 0.5,
+  "escala_recompensa": 0.1,
+  "simetria_treino": true,
+  "canais": 32,
+  "camadas": 5,
+  "avaliar_cada": 5000,
+  "threads": 6,
+  "checkpoints": true,
+  "continuar_de": "resultados/ppo_ajuste/9x9/checkpoints_semente0/ep0170157.pt",
+  "saida": "resultados/ppo_ajuste"
+ },
+ "curva": [
+  {
+   "episodio": 150023,
+   "vitorias": 0.681
+  },
+  {
+   "episodio": 155055,
+   "vitorias": 0.688
+  },
+  {
+   "episodio": 160089,
+   "vitorias": 0.683
+  },
+  {
+   "episodio": 165144,
+   "vitorias": 0.688
+  },
+  {
+   "episodio": 170157,
+   "vitorias": 0.702
+  },
+  {
+   "episodio": 175325,
+   "vitorias": 0.681
+  },
+  {
+   "episodio": 180485,
+   "vitorias": 0.694
+  },
+  {
+   "episodio": 185743,
+   "vitorias": 0.67
+  },
+  {
+   "episodio": 190773,
+   "vitorias": 0.708
+  },
+  {
+   "episodio": 195973,
+   "vitorias": 0.68
+  },
+  {
+   "episodio": 201223,
+   "vitorias": 0.679
+  },
+  {
+   "episodio": 206377,
+   "vitorias": 0.675
+  },
+  {
+   "episodio": 211608,
+   "vitorias": 0.663
+  },
+  {
+   "episodio": 216782,
+   "vitorias": 0.668
+  },
+  {
+   "episodio": 221866,
+   "vitorias": 0.7
+  },
+  {
+   "episodio": 226972,
+   "vitorias": 0.724
+  },
+  {
+   "episodio": 232069,
+   "vitorias": 0.717
+  },
+  {
+   "episodio": 237214,
+   "vitorias": 0.717
+  },
+  {
+   "episodio": 242395,
+   "vitorias": 0.751
+  },
+  {
+   "episodio": 247493,
+   "vitorias": 0.728
+  },
+  {
+   "episodio": 252616,
+   "vitorias": 0.736
+  },
+  {
+   "episodio": 257701,
+   "vitorias": 0.735
+  },
+  {
+   "episodio": 262785,
+   "vitorias": 0.732
+  },
+  {
+   "episodio": 267836,
+   "vitorias": 0.74
+  },
+  {
+   "episodio": 270051,
+   "vitorias": 0.742
+  }
+ ],
+ "tempo_s": 10035
+}

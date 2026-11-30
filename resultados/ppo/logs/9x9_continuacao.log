@@ -1,0 +1,10 @@
+retomando de resultados/ppo/9x9/checkpoints_semente0/ep0114283.pt (114283 partidas)
+ep  114283  teste  63.1%  treino   0.0%    3176s  
+ep  119349  teste  63.6%  treino  62.1%    3273s  entropia 0.784  kl 0.026  cortado 0.167  erro_valor 0.202
+ep  124362  teste  66.7%  treino  65.0%    3379s  entropia 0.713  kl 0.021  cortado 0.141  erro_valor 0.188
+ep  129420  teste  66.5%  treino  63.8%    3487s  entropia 0.718  kl 0.018  cortado 0.127  erro_valor 0.190
+ep  134437  teste  68.2%  treino  64.0%    3608s  entropia 0.791  kl 0.014  cortado 0.124  erro_valor 0.212
+ep  139469  teste  66.1%  treino  64.1%    3724s  entropia 0.789  kl 0.009  cortado 0.092  erro_valor 0.194
+ep  144514  teste  67.8%  treino  63.7%    4150s  entropia 0.829  kl 0.005  cortado 0.056  erro_valor 0.201
+ep  149751  teste  67.8%  treino  64.6%    4256s  entropia 0.914  kl 0.001  cortado 0.011  erro_valor 0.195
+final: 68.1% de vitórias em 4263s

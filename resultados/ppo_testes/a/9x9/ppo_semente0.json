@@ -1,0 +1,51 @@
+{
+ "algoritmo": "PPO",
+ "config": {
+  "tabuleiro": "9x9",
+  "semente": 0,
+  "episodios": 170000,
+  "paralelos": 64,
+  "passos": 64,
+  "gamma": 0.9,
+  "lambda_gae": 0.95,
+  "corte": 0.2,
+  "epocas": 8,
+  "lote": 512,
+  "lr": 0.0002,
+  "lr_final": 1e-05,
+  "entropia": 0.01,
+  "peso_valor": 0.5,
+  "escala_recompensa": 0.1,
+  "simetria_treino": false,
+  "canais": 32,
+  "camadas": 5,
+  "avaliar_cada": 5000,
+  "threads": 4,
+  "checkpoints": true,
+  "continuar_de": "resultados/ppo/9x9/checkpoints_semente0/ep0150023.pt",
+  "saida": "resultados/ppo_testes/a"
+ },
+ "curva": [
+  {
+   "episodio": 150023,
+   "vitorias": 0.681
+  },
+  {
+   "episodio": 155207,
+   "vitorias": 0.685
+  },
+  {
+   "episodio": 160426,
+   "vitorias": 0.706
+  },
+  {
+   "episodio": 165711,
+   "vitorias": 0.713
+  },
+  {
+   "episodio": 170078,
+   "vitorias": 0.702
+  }
+ ],
+ "tempo_s": 3202
+}

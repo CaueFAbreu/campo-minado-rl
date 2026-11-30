@@ -1,8 +1,10 @@
-"""Gera os dois gráficos dos slides a partir de resultados/.
+"""Gera os dois gráficos da DQN a partir de resultados/.
 
-    python graficos.py
+    python graficos.py                         # só o 9x9 (o padrão)
+    python graficos.py --tabuleiros 5x5 9x9    # um painel por tabuleiro
 """
 
+import argparse
 import json
 from pathlib import Path
 
@@ -38,9 +40,11 @@ def eixo_porcentagem(ax):
     ax.tick_params(length=0)
 
 
-def curva(resumo):
-    fig, eixos = plt.subplots(1, 2, figsize=(16, 5.8), sharey=True)
-    for ax, tab in zip(eixos, NOME_TAB):
+def curva(resumo, tabs):
+    fig, eixos = plt.subplots(1, len(tabs), figsize=(8 * len(tabs) if len(tabs) > 1 else 11, 5.8 if len(tabs) > 1 else 6.4),
+                              sharey=True, squeeze=False)
+    eixos = eixos[0]
+    for ax, tab in zip(eixos, tabs):
         dados = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((PASTA / tab).glob("dqn_semente*.json"))]
         corridas = [d["curva"] for d in dados]
         # Média e faixa enquanto todas as sementes têm dados; depois, a que treinou por mais tempo.
@@ -94,13 +98,14 @@ def curva(resumo):
     linhas = [plt.Line2D([], [], color=COR[k], lw=2.5) for k in COR]
     linhas.append(plt.Rectangle((0, 0), 1, 1, color=COR["DQN"], alpha=0.12))
     fig.legend(linhas, ["Ao acaso", "Resolvedor lógico", "DQN (média das sementes)", "DQN: pior e melhor semente"],
-               loc="upper right", ncol=4, frameon=False, fontsize=14, bbox_to_anchor=(0.99, 1.0))
-    fig.tight_layout(rect=(0, 0, 1, 0.93), w_pad=3)
+               loc="upper right", ncol=4 if len(tabs) > 1 else 2, frameon=False, fontsize=14,
+               bbox_to_anchor=(0.99, 1.0))
+    fig.tight_layout(rect=(0, 0, 1, 0.93 if len(tabs) > 1 else 0.86), w_pad=3)
     fig.savefig(PASTA / "curva_aprendizado.png", dpi=150)
     plt.close(fig)
 
 
-def comparacao(resumo):
+def comparacao(resumo, tabs):
     """Barras deitadas, um painel por tabuleiro: as referências, a DQN antes e depois das melhorias
     e a combinação da lógica com o chute da DQN."""
     barras = [  # (rótulo, cor, como obter o valor)
@@ -111,8 +116,9 @@ def comparacao(resumo):
         ("DQN final", COR["DQN"], lambda r: r["DQN final"]["vitorias"]),
         ("Lógica + chute da DQN", "#2E7D6F", lambda r: r["Lógica + chute da DQN"]),
     ]
-    fig, eixos = plt.subplots(2, 1, figsize=(9.6, 6.6), sharex=True)
-    for ax, tab in zip(eixos, NOME_TAB):
+    fig, eixos = plt.subplots(len(tabs), 1, figsize=(9.6, 3.3 * len(tabs) + 0.6), sharex=True, squeeze=False)
+    eixos = eixos[:, 0]
+    for ax, tab in zip(eixos, tabs):
         y = np.arange(len(barras))[::-1]
         for yi, (rotulo, cor, valor) in zip(y, barras):
             v = valor(resumo[tab])
@@ -136,7 +142,10 @@ def comparacao(resumo):
 
 
 if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--tabuleiros", nargs="+", choices=list(NOME_TAB), default=["9x9"])
+    tabs = [t for t in NOME_TAB if t in p.parse_args().tabuleiros]
     resumo = json.loads((PASTA / "resumo.json").read_text(encoding="utf-8"))
-    curva(resumo)
-    comparacao(resumo)
+    curva(resumo, tabs)
+    comparacao(resumo, tabs)
     print("gráficos salvos em", PASTA)

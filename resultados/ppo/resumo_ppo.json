@@ -1,0 +1,89 @@
+{
+ "5x5": {
+  "Ao acaso": 0.0285,
+  "Resolvedor lógico": 0.6122,
+  "Probabilidade exata": 0.7525,
+  "DQN final": {
+   "vitorias": 0.6523,
+   "validacao": 0.6735,
+   "checkpoint": "5x5/checkpoints_semente0/ep0032007.pt",
+   "simetria": false,
+   "versao": "DQN"
+  },
+  "variantes": {
+   "PPO": {
+    "vitorias": 0.748,
+    "validacao": 0.752,
+    "checkpoint": "ppo/5x5/checkpoints_semente0/ep0150318.pt",
+    "simetria": false
+   },
+   "PPO + média nas simetrias": {
+    "vitorias": 0.7071,
+    "validacao": 0.7305,
+    "checkpoint": "ppo/5x5/checkpoints_semente0/ep0150318.pt",
+    "simetria": true
+   }
+  },
+  "PPO final": {
+   "vitorias": 0.748,
+   "validacao": 0.752,
+   "checkpoint": "ppo/5x5/checkpoints_semente0/ep0150318.pt",
+   "simetria": false,
+   "versao": "PPO"
+  },
+  "Lógica + chute do PPO": 0.7765,
+  "tempo_treino_s": {
+   "PPO": 1593
+  }
+ },
+ "9x9": {
+  "Ao acaso": 0.0001,
+  "Resolvedor lógico": 0.7917,
+  "Probabilidade exata": 0.9016,
+  "DQN final": {
+   "vitorias": 0.8733,
+   "validacao": 0.8865,
+   "checkpoint": "mse/9x9/checkpoints_semente0/ep0166002.pt",
+   "simetria": true,
+   "versao": "DQN com erro quadrático + média nas simetrias"
+  },
+  "variantes": {
+   "PPO": {
+    "vitorias": 0.6963,
+    "validacao": 0.689,
+    "checkpoint": "ppo/9x9/checkpoints_semente0/ep0150023.pt",
+    "simetria": false
+   },
+   "PPO + média nas simetrias": {
+    "vitorias": 0.797,
+    "validacao": 0.802,
+    "checkpoint": "ppo/9x9/checkpoints_semente0/ep0150023.pt",
+    "simetria": true
+   },
+   "PPO ajustado": {
+    "vitorias": 0.7338,
+    "validacao": 0.7315,
+    "checkpoint": "ppo_ajuste/9x9/checkpoints_semente0/ep0226972.pt",
+    "simetria": false
+   },
+   "PPO ajustado + média nas simetrias": {
+    "vitorias": 0.809,
+    "validacao": 0.8145,
+    "checkpoint": "ppo_ajuste/9x9/checkpoints_semente0/ep0226972.pt",
+    "simetria": true
+   }
+  },
+  "PPO final": {
+   "vitorias": 0.809,
+   "validacao": 0.8145,
+   "checkpoint": "ppo_ajuste/9x9/checkpoints_semente0/ep0226972.pt",
+   "simetria": true,
+   "versao": "PPO ajustado + média nas simetrias"
+  },
+  "Lógica + chute do PPO": 0.8852,
+  "tempo_treino_s": {
+   "PPO": 4263,
+   "PPO ajustado": 10035
+  }
+ }
+}

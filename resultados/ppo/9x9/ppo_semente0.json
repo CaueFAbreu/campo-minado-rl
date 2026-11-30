@@ -1,0 +1,154 @@
+{
+ "algoritmo": "PPO",
+ "config": {
+  "tabuleiro": "9x9",
+  "semente": 0,
+  "episodios": 150000,
+  "paralelos": 64,
+  "passos": 64,
+  "gamma": 0.9,
+  "lambda_gae": 0.95,
+  "corte": 0.2,
+  "epocas": 8,
+  "lote": 512,
+  "lr": 0.000246,
+  "lr_final": 1e-05,
+  "entropia": 0.01,
+  "peso_valor": 0.5,
+  "escala_recompensa": 0.1,
+  "canais": 32,
+  "camadas": 5,
+  "avaliar_cada": 5000,
+  "threads": 6,
+  "checkpoints": true,
+  "continuar_de": "resultados/ppo/9x9/checkpoints_semente0/ep0114283.pt",
+  "saida": "resultados/ppo"
+ },
+ "curva": [
+  {
+   "episodio": 0,
+   "vitorias": 0.0
+  },
+  {
+   "episodio": 5403,
+   "vitorias": 0.037
+  },
+  {
+   "episodio": 10582,
+   "vitorias": 0.129
+  },
+  {
+   "episodio": 15818,
+   "vitorias": 0.268
+  },
+  {
+   "episodio": 21116,
+   "vitorias": 0.37
+  },
+  {
+   "episodio": 26155,
+   "vitorias": 0.47
+  },
+  {
+   "episodio": 31435,
+   "vitorias": 0.459
+  },
+  {
+   "episodio": 36749,
+   "vitorias": 0.463
+  },
+  {
+   "episodio": 42030,
+   "vitorias": 0.526
+  },
+  {
+   "episodio": 47270,
+   "vitorias": 0.503
+  },
+  {
+   "episodio": 52509,
+   "vitorias": 0.476
+  },
+  {
+   "episodio": 57741,
+   "vitorias": 0.488
+  },
+  {
+   "episodio": 62921,
+   "vitorias": 0.502
+  },
+  {
+   "episodio": 68137,
+   "vitorias": 0.515
+  },
+  {
+   "episodio": 73248,
+   "vitorias": 0.561
+  },
+  {
+   "episodio": 78349,
+   "vitorias": 0.549
+  },
+  {
+   "episodio": 83412,
+   "vitorias": 0.55
+  },
+  {
+   "episodio": 88521,
+   "vitorias": 0.565
+  },
+  {
+   "episodio": 93535,
+   "vitorias": 0.596
+  },
+  {
+   "episodio": 98563,
+   "vitorias": 0.595
+  },
+  {
+   "episodio": 103853,
+   "vitorias": 0.585
+  },
+  {
+   "episodio": 109081,
+   "vitorias": 0.604
+  },
+  {
+   "episodio": 114283,
+   "vitorias": 0.631
+  },
+  {
+   "episodio": 119349,
+   "vitorias": 0.636
+  },
+  {
+   "episodio": 124362,
+   "vitorias": 0.667
+  },
+  {
+   "episodio": 129420,
+   "vitorias": 0.665
+  },
+  {
+   "episodio": 134437,
+   "vitorias": 0.682
+  },
+  {
+   "episodio": 139469,
+   "vitorias": 0.661
+  },
+  {
+   "episodio": 144514,
+   "vitorias": 0.678
+  },
+  {
+   "episodio": 149751,
+   "vitorias": 0.678
+  },
+  {
+   "episodio": 150023,
+   "vitorias": 0.681
+  }
+ ],
+ "tempo_s": 4263
+}

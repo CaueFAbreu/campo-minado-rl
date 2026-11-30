@@ -148,6 +148,8 @@ Vitórias em 10.000 tabuleiros 9×9 de teste:
 O PPO final é a rede ajustada de 227 mil partidas, com a média nas 8 simetrias. Todas as versões, com
 a validação de cada uma, estão em `resultados/ppo/resumo_ppo.json`.
 
+Apresentação do PPO em [apresentacao-ppo.pdf](entrega-03-ppo/apresentacao-ppo.pdf).
+
 ![DQN e PPO durante o treino](resultados/ppo/curva_dqn_ppo.png)
 
 ![DQN e PPO nos 10.000 tabuleiros de teste](resultados/ppo/comparacao_dqn_ppo.png)

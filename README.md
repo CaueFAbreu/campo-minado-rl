@@ -5,8 +5,10 @@ para abrir, tentando abrir todas as casas seguras sem acertar uma mina.
 
 ## VÍDEO APRESENTAÇÃO FINAL
 
-**[▶ VÍDEO APRESENTAÇÃO FINAL](entrega-03-ppo/gravacao-da-chamada.mp4)** (19 min 32 s): apresentação da DQN, do PPO e da
-comparação entre os dois. Os slides estão em [apresentacao-dqn-ppo.pdf](entrega-03-ppo/apresentacao-dqn-ppo.pdf).
+**[▶ VÍDEO APRESENTAÇÃO FINAL](https://youtu.be/fPXCKVZwveo)** (YouTube, 19 min 32 s): apresentação da DQN, do PPO e
+da comparação entre os dois. Os slides estão em [apresentacao-dqn-ppo.pdf](entrega-03-ppo/apresentacao-dqn-ppo.pdf).
+
+<sub>Cópia do vídeo no repositório: [gravacao-da-chamada.mp4](entrega-03-ppo/gravacao-da-chamada.mp4).</sub>
 
 ## Problema
 

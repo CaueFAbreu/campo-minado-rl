@@ -3,6 +3,11 @@
 Agente de aprendizado por reforço que aprende a jogar Campo Minado: a cada jogada, escolhe uma casa
 para abrir, tentando abrir todas as casas seguras sem acertar uma mina.
 
+## VÍDEO APRESENTAÇÃO FINAL
+
+**[▶ VÍDEO APRESENTAÇÃO FINAL](entrega-03-ppo/gravacao-da-chamada.mp4)** (19 min 32 s): apresentação da DQN, do PPO e da
+comparação entre os dois. Os slides estão em [apresentacao-dqn-ppo.pdf](entrega-03-ppo/apresentacao-dqn-ppo.pdf).
+
 ## Problema
 
 Os números do tabuleiro permitem deduzir parte das jogadas, mas nem todas. Às vezes, há mais de uma
